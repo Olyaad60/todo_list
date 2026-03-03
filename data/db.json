@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "027e",
+      "name": "wandimu"
+    },
+    {
+      "id": "7110",
+      "name": "olyad"
+    },
+    {
+      "id": "0620",
+      "name": "nati"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
